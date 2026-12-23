@@ -36,9 +36,13 @@ which is the worst case the real app's sliders would cause.
 
 ## Build and run
 
-Requirements: Android Studio (Ladybug or newer), JDK 17+, the PICO emulator from PICO's
-developer site, and network access to `https://artifact.bytedance.com/repository/Volcengine`
-(where the Spatial SDK is published).
+**Step-by-step guide:** [docs/HOWTO.md](docs/HOWTO.md) covers building on Fedora Atomic,
+running on the PICO emulator or a headset with PICO CLI, and connecting Claude Code to PICO's
+official plugin and MCP servers. Note that PICO lists its emulator for Windows and macOS only.
+
+Requirements: JDK 21 and the Android SDK (or Android Studio), the PICO emulator on a Windows or
+Mac machine (or a PICO headset), and network access to
+`https://artifact.bytedance.com/repository/Volcengine` (where the Spatial SDK is published).
 
 ```bash
 git checkout spike/spatial-sdk-graph-test
